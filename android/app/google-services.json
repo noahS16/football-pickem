@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "130450504654",
+    "project_id": "noahs-football-app",
+    "storage_bucket": "noahs-football-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130450504654:android:3b3f3bb18b2a6d727e899f",
+        "android_client_info": {
+          "package_name": "com.example.hot_picks"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "130450504654-ui2vlqlikt96j8phnce8382oenr0ub6c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hot_picks",
+            "certificate_hash": "5a7ed51effd6148355ce5e755783c2986528bd2c"
+          }
+        },
+        {
+          "client_id": "130450504654-4f0hhpr7vkt01ehgs4vripfgmqv074mq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVq-HjH6eoGeqnmQnkbfnTIgd8JOTPYwI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "130450504654-4f0hhpr7vkt01ehgs4vripfgmqv074mq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "130450504654-mq27d7l8bf86vnj3ddl93glo6idqbj17.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.hotPicks"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
